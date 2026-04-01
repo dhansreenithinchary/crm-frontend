@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🔥 DARK CALENDAR THEME */
+
+.calendar-dark .react-calendar {
+  background: transparent;
+  border: none;
+  color: white;
+  width: 100%;
+}
+
+.react-calendar__tile {
+  background: #1a1a1a;
+  margin: 4px;
+  border-radius: 8px;
+  color: #aaa;
+}
+
+.react-calendar__tile--active {
+  background: #D4AF37 !important;
+  color: black !important;
+}
+
+.react-calendar__tile:hover {
+  background: #333;
+}
+
+.react-calendar__navigation button {
+  color: #D4AF37;
+  min-width: 20px !important;
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center;
+  color: #888;
+}
+
+.calendar-dark .react-calendar {
+  background: transparent;
+  border: none;
+  color: white;
+}
+
+.react-calendar__tile {
+  background: #1a1a1a;
+  margin: 4px;
+  border-radius: 8px;
+}
+
+.react-calendar__tile--active {
+  background: #D4AF37 !important;
+  color: black !important;
+}
+
+.react-calendar__tile--range {
+  background: rgba(212, 175, 55, 0.2);
+}
+
+.react-calendar__tile--rangeStart,
+.react-calendar__tile--rangeEnd {
+  background: #D4AF37 !important;
+  color: black !important;
+}
+
+.react-calendar__tile--now{
+  background: #D4AF37 !important;
+  color: #ffffff !important;
+}
+
+/* 🔥 DARK CALENDAR */
+
+.calendar-dark .react-calendar {
+  background: transparent;
+  border: none;
+  color: white;
+}
+
+.react-calendar__tile {
+  background: #1a1a1a;
+  margin: 4px;
+  border-radius: 10px;
+  color: #aaa;
+}
+
+.react-calendar__tile--active {
+  background: #D4AF37 !important;
+  color: black !important;
+}
+
+.react-calendar__tile--range {
+  background: rgba(212, 175, 55, 0.2);
+}
+
+.react-calendar__tile--rangeStart,
+.react-calendar__tile--rangeEnd {
+  background: #D4AF37 !important;
+  color: black !important;
+}
+
+.react-calendar__navigation button {
+  color: #D4AF37;
+}
+
+/* 🔥 THIN GOLD SCROLLBAR */
+
+/* Chrome, Edge, Safari */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a; /* black */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4AF37; /* gold */
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e6c35c;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #D4AF37 #0a0a0a;
+}
+
+/* 🔥 FULL BLACK AG GRID */
+
+.ag-theme-alpine-dark {
+  --ag-background-color: #000000;
+  --ag-foreground-color: #ffffff;
+
+  --ag-header-background-color: #000000;
+  --ag-header-foreground-color: #D4AF37;
+
+  --ag-row-hover-color: #111111;
+  --ag-row-border-color: #111111;
+
+  --ag-border-color: #111111;
+
+  --ag-odd-row-background-color: #050505;
+  --ag-even-row-background-color: #000000;
+
+  --ag-font-size: 13px;
+}
+
+/* 🔥 HEADER */
+.ag-theme-alpine-dark .ag-header {
+  background: #000000 !important;
+  border-bottom: 1px solid #111111;
+}
+
+/* 🔥 ROWS */
+.ag-theme-alpine-dark .ag-row {
+  background: #000000 !important;
+}
+
+.ag-theme-alpine-dark .ag-row:nth-child(even) {
+  background: #050505 !important;
+}
+
+/* 🔥 HOVER */
+.ag-theme-alpine-dark .ag-row:hover {
+  background: #111111 !important;
+}
+
+/* 🔥 CELLS */
+.ag-theme-alpine-dark .ag-cell {
+  border-color: #111111 !important;
+}
+
+/* 🔥 PAGINATION */
+.ag-theme-alpine-dark .ag-paging-panel {
+  background: #000000 !important;
+  border-top: 1px solid #111111;
+  color: #aaa;
+}
+
+/* 🔥 FOOTER TEXT */
+.ag-theme-alpine-dark .ag-paging-panel span {
+  color: #aaa !important;
+}
+
+/* 🔥 INPUTS INSIDE GRID */
+.ag-theme-alpine-dark input {
+  background: #000000 !important;
+  color: white;
+  border: 1px solid #222;
+}
